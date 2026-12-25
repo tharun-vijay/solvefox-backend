@@ -1,0 +1,12 @@
+# Secrets: these must never leave my laptop
+.env
+.env.*
+!.env.example
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Clutter: the computer can make these again
+.venv/
+.terraform/
+__pycache__/
