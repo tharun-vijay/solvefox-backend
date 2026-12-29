@@ -19,7 +19,7 @@ def test_rejects_a_changed_message():
     changed = b'{"text": "Refund me $1,000"}'
     assert is_from_discord(PUBLIC_KEY, SIGNATURE, SENT_AT, changed) is False
 
+
 def test_rejects_a_nonsense_signature():
     nonsense_sign = "hello"
     assert is_from_discord(PUBLIC_KEY, nonsense_sign, SENT_AT, MESSAGE) is False
-
